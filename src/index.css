@@ -187,7 +187,7 @@ ul { list-style: none; }
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 0 var(--g) clamp(60px, 10vh, 100px);
+  padding: 90px var(--g) clamp(60px, 10vh, 100px);
   overflow: hidden;
 }
 .hero-canvas {
@@ -206,7 +206,7 @@ ul { list-style: none; }
 }
 .hero-h1 {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(4.5rem, 15vw, 13rem);
+  font-size: clamp(3.2rem, 8.5vw, 8rem);
   line-height: 0.88;
   letter-spacing: 0.02em;
   color: var(--text);

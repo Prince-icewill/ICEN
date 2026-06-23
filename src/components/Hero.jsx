@@ -96,8 +96,8 @@ export default function Hero({ loaderDone }) {
     if (!loaderDone) return
 
     gsap.to('.hero-h1 .line em', {
-      y: '0%', duration: 1.1, stagger: 0.08, ease: 'power4.out', delay: 0.05,
-    })
+  y: '0%', duration: 1.1, stagger: 0.08, ease: 'power4.out', delay: 0.05,
+})
     gsap.to(['.hero-eye', '.hero-sub', '.hero-btns', '.scroll-ind'], {
       opacity: 1, y: 0, duration: 0.85, stagger: 0.13, ease: 'power3.out', delay: 0.4,
     })
